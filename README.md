@@ -4,8 +4,10 @@
 I'm a final-year Computer Engineering student passionate about programming, software development, Artificial Intelligence, and emerging technologies.
 I enjoy learning new technologies, solving problems, and building practical projects that turn ideas into real-world applications.
 
-  Email Me 👉 ✉️ **kalashgite220@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
+  Email Me 👉 ✉️ **kalashgite220@gmail.com** For Collaboration/Project or Anything Else.
+  
+  Check My Portfolio 👉 ✉️ **https://kalashgite-dev.github.io/**
+  
 # 🚀 I'm Currently Working On
 - AI-Powered Job Application Tracker
 - Building practical software development projects
